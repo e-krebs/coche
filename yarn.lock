@@ -1227,7 +1227,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@clerk/backend@npm:^3.21.0, @clerk/backend@npm:^3.26.4":
+"@clerk/backend@npm:^3.21.0":
   version: 3.26.4
   resolution: "@clerk/backend@npm:3.26.4"
   dependencies:
@@ -1235,6 +1235,16 @@ __metadata:
     standardwebhooks: "npm:^1.0.0"
     tslib: "npm:2.8.1"
   checksum: 10c0/ca397df481c6a7b40be0fd144b94d164b7ef5ce8e75f8191bf4a48ed3c6c26d9e228118d9e2e60df23c57a7601de0187ab4f75dccbef19a3c658ebf687318b22
+  languageName: node
+  linkType: hard
+
+"@clerk/backend@npm:^3.33.1":
+  version: 3.33.1
+  resolution: "@clerk/backend@npm:3.33.1"
+  dependencies:
+    "@clerk/shared": "npm:^4.50.0"
+    standardwebhooks: "npm:^1.0.0"
+  checksum: 10c0/866690a7518ca76d0be0997fae5fb2a7d6f4b60502083abf040fe71799936b8f53e6c3fa4435b7c5bcc8211c876c7517f761243a58fd2c27b78b810fa4506281
   languageName: node
   linkType: hard
 
@@ -1298,12 +1308,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@clerk/localizations@npm:^4.24.3":
-  version: 4.24.3
-  resolution: "@clerk/localizations@npm:4.24.3"
+"@clerk/localizations@npm:^4.28.0":
+  version: 4.28.0
+  resolution: "@clerk/localizations@npm:4.28.0"
   dependencies:
-    "@clerk/shared": "npm:^4.43.0"
-  checksum: 10c0/0eb3c06305108bcd700153bb17464959ce10caa79e0940730f6cd60036bb25864ec55e1e8dcf08198c90d27cf4e1251727261fb2ce9c4cff8f14c53c2087842a
+    "@clerk/shared": "npm:^4.50.0"
+  checksum: 10c0/92d44bea7453dc91ebe52dbf5499ef16e416c258c26c67ed83e20d729b96d66495119d41d4d509fe84839e721045dde913f9c39077086e49038234e3d9744a6f
   languageName: node
   linkType: hard
 
@@ -1346,6 +1356,26 @@ __metadata:
     react-dom:
       optional: true
   checksum: 10c0/8554d56ce6ca8aa9775ff4f3432967bc49c9b13e271d176d807ba9fedaedf999b33cc40408319421ba63d5c8565726394df9821c6a566fc16d2481f2386a36ed
+  languageName: node
+  linkType: hard
+
+"@clerk/shared@npm:^4.50.0":
+  version: 4.50.0
+  resolution: "@clerk/shared@npm:4.50.0"
+  dependencies:
+    "@tanstack/query-core": "npm:^5.101.4"
+    dequal: "npm:2.0.3"
+    glob-to-regexp: "npm:0.4.1"
+    js-cookie: "npm:3.0.8"
+  peerDependencies:
+    react: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
+    react-dom: ^18.0.0 || ~19.0.3 || ~19.1.4 || ~19.2.3 || ~19.3.0-0
+  peerDependenciesMeta:
+    react:
+      optional: true
+    react-dom:
+      optional: true
+  checksum: 10c0/647f1f53a9affe7e80b0f728cea6c4adbbf4a705d5b7b9a754a998c8350f09ce67cf9e547a4dc8e7c4cc6945eafcf4f116ecca75c0068818d53abe37177f0920
   languageName: node
   linkType: hard
 
@@ -6070,10 +6100,10 @@ __metadata:
   resolution: "coche@workspace:."
   dependencies:
     "@axe-core/playwright": "npm:4.13.0"
-    "@clerk/backend": "npm:^3.26.4"
+    "@clerk/backend": "npm:^3.33.1"
     "@clerk/clerk-js": "npm:5"
     "@clerk/clerk-react": "npm:5.61.3"
-    "@clerk/localizations": "npm:^4.24.3"
+    "@clerk/localizations": "npm:^4.28.0"
     "@clerk/testing": "npm:^2.2.39"
     "@clerk/themes": "npm:2.4.57"
     "@cloudflare/vitest-pool-workers": "npm:^0.22.0"
